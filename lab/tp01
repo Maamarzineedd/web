@@ -1,0 +1,57 @@
+../html
+ <!DOCTYPE html>
+<html lang="en">
+ <head>
+ <h1 class="titel">welcom to my web site</h1>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h3 class="titel">Web Develpoment(lab1)</h3>
+    <div>
+      <span class="word"> FULL name:</span>
+      <span> ALI ben Ali</span>
+    </div>
+    <br />
+    <div><span class="word"> Age:</span> <span> 20 years old</span></div>
+    <br />
+    <div>
+      <span class="word"> Claas:</span>
+      <span> computer science</span>
+    </div>
+    <br />
+    <div>
+      <span class="word"> University:</span>
+      <span> University of Eloude</span>
+    </div>
+    <br />
+    <div class="photo">
+      <img
+        src="c:\Users\hp\Pictures\images.jpeg"
+        width="200px"
+        height="200px"
+      />
+    </div>
+  </body>
+</html>
+./scc
+.titel {
+  text-align: center;
+}
+h3 {
+  color: red;
+}
+h4 {
+  color: rgb(105, 255, 105);
+}
+.ftf {
+  color: aquamarine;
+}
+
+.word {
+  color: green;
+}
+ .photo {
+  position: absolute;
+  top: 20%;
+ left: 35%;
+ }
